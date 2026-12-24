@@ -1,0 +1,27 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+.env
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.DS_Store
+.idea/
+.vscode/
+*.log
+.git-bayyinah-old/
+# Local Qdrant data
+data/qdrant/
+storage/
+.qdrant-initialized
+output.json
+# local data
+/data/raw/uploads/*
+!/data/raw/uploads/.gitkeep
+/data/processed/*
+!/data/processed/.gitkeep
